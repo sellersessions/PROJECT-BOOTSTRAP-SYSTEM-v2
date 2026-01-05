@@ -239,11 +239,11 @@ See **DECISION-TOOLS/Gate-Selector.md** to determine how many gates you need.
 
 **Quick Reference:**
 
-| Risk Profile | Gates | Examples                                                               |
-| ------------ | ----- | ---------------------------------------------------------------------- |
-| 🟢 LOW       | 1-2   | Task completion, final checkpoint                                      |
-| 🟡 MEDIUM    | 2-3   | Stakeholder approval, accuracy check, final sign-off                   |
-| 🔴 HIGH      | 4-6   | Factual accuracy, compliance, legal confirmation, stakeholder approval |
+| Risk Profile | Gates | Examples                                                                      |
+| ------------ | ----- | ----------------------------------------------------------------------------- |
+| 🟢 LOW       | 1-2   | Task completion, final checkpoint                                             |
+| 🟡 MEDIUM    | 2-3   | Stakeholder approval, accuracy check, final sign-off                          |
+| 🔴 HIGH      | 4-6   | Factual accuracy, data verification, stakeholder approval, multi-channel sync |
 
 ### Template for Each Gate:
 

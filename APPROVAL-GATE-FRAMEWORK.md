@@ -37,21 +37,21 @@
 
 ---
 
-### 🔴 HIGH RISK (Financial, Legal, Critical)
+### 🔴 HIGH RISK (Financial, Technical, Critical)
 
-**Projects:** Settlement documentation, financial planning, compliance, security
-**Problem if drift happens:** Legal consequences, financial loss, security breach
-**Gates needed:** 4-6 (factual + legal + compliance + stakeholder + documentation + sharing)
+**Projects:** Multi-channel operations, financial reporting, data accuracy, API integrations
+**Problem if drift happens:** Financial loss, technical failures, data corruption
+**Gates needed:** 4-6 (factual + accuracy + stakeholder + documentation + approval)
 **Example:** Contact for custom guidance
 
 **Gate Checklist:**
 
 - [ ] GATE 1: Factual accuracy verification
-- [ ] GATE 2: Compliance/legal review
+- [ ] GATE 2: Data quality review
 - [ ] GATE 3: Evidence verification
-- [ ] GATE 4: Expert confirmation (solicitor, CFO, etc.)
+- [ ] GATE 4: Expert confirmation (QA lead, financial analyst, etc.)
 - [ ] GATE 5: Documentation sign-off
-- [ ] GATE 6: Sharing approval (before sending to external parties)
+- [ ] GATE 6: Approval (before finalizing)
 
 ---
 
@@ -145,31 +145,31 @@ Any factual errors? Corrections needed?
 
 ---
 
-### TEMPLATE: Compliance/Legal Gate (HIGH RISK)
+### TEMPLATE: Data Quality Gate (HIGH RISK)
 
 ```markdown
-### GATE 4: Legal/Compliance Verification
+### GATE 4: Data Quality Verification
 
-**Trigger:** Before finalizing documents for external sharing
+**Trigger:** Before finalizing data for stakeholder delivery
 
 **What Claude Shows User:**
 ```
 
-Compliance Checklist:
+Data Quality Checklist:
 
-- [ ] All facts verified by [responsible party]
+- [ ] All metrics verified by [responsible party]
 - [ ] Formatting matches [required standard]
-- [ ] Sensitive information redacted? [Y/N]
-- [ ] Ready for [solicitor/auditor/compliance team]?
+- [ ] Data accuracy confirmed? [Y/N]
+- [ ] Ready for [QA lead/manager/stakeholder]?
 
-Proceed with external submission?
+Proceed with delivery?
 
 ```
 
 **User's Options:**
 - ✅ Proceed: "Yes, verified and ready to send."
 - 🔧 Corrections: "[Item] needs [change]. Then proceed."
-- 🔄 Legal Review: "Hold. Need [lawyer/compliance] to review first."
+- 🔄 Escalate: "Hold. Need [manager/QA lead] to review first."
 ```
 
 ---
@@ -177,20 +177,20 @@ Proceed with external submission?
 ### TEMPLATE: External Sharing Gate (HIGH RISK)
 
 ```markdown
-### GATE 5: External Sharing Approval
+### GATE 5: Stakeholder Approval
 
-**Trigger:** Before sending documents to solicitor, client, or external party
+**Trigger:** Before delivering final outputs to stakeholders
 
 **What Claude Shows User:**
 ```
 
-EXTERNAL SHARING — FINAL APPROVAL:
+DELIVERY APPROVAL — FINAL CHECK:
 
-Document: [What's being shared?]
+Deliverable: [What's being delivered?]
 Recipient: [Who receives it?]
 Contents: [What info is included?]
 
-⚠️ REMINDER: This is being shared OUTSIDE your organization.
+⚠️ REMINDER: This is being shared with stakeholders.
 
 - Is this accurate?
 - Is this what you want to share?
@@ -247,7 +247,7 @@ Final approval to send?
 - BEFORE consolidating data? (accuracy gate)
 - BEFORE approving? (stakeholder gate)
 - BEFORE finalizing? (compliance gate)
-- BEFORE external sharing? (legal gate)
+- BEFORE stakeholder delivery? (accuracy gate)
 
 ---
 
@@ -255,11 +255,11 @@ Final approval to send?
 
 If you have 6 gates and can only do some, prioritize this way:
 
-1. 🔴 **External Sharing Gate** — Never auto-share with external parties
-2. 🔴 **Legal/Compliance Gate** — High-stakes decisions must be verified
+1. 🔴 **Stakeholder Approval Gate** — Never auto-share without confirmation
+2. 🔴 **Data Accuracy Gate** — High-stakes decisions must be verified
 3. 🟠 **Factual Accuracy Gate** — Prevent false info from spreading
 4. 🟠 **Approval Gate** — Stakeholder sign-off prevents rework
-5. 🟡 **Compliance Gate** — Ensures standards met
+5. 🟡 **Quality Gate** — Ensures standards met
 6. 🟡 **Checkpoint Gate** — Saves progress (lowest risk)
 
 ---
@@ -294,7 +294,7 @@ If you have 6 gates and can only do some, prioritize this way:
 
 - ✅ "Before submitting design, show stakeholder summary and ask: approve?"
 - ✅ "Before updating timeline, list 3 facts and ask: any corrections?"
-- ✅ "Before sending to solicitor, verify: facts + format + redactions complete?"
+- ✅ "Before delivering report, verify: metrics + format + accuracy complete?"
 
 ---
 
@@ -329,14 +329,14 @@ After you define gates, test them:
 
 - Gate 1: Task completion (checkbox)
 
-### Legal/Financial Project (High Risk)
+### Multi-Channel Operations Project (High Risk)
 
-- Gate 1: Factual accuracy (facts verified)
-- Gate 2: Compliance check (legal requirements)
-- Gate 3: Evidence verification (documents correct)
-- Gate 4: Solicitor/Expert approval (external expert)
+- Gate 1: Factual accuracy (data verified)
+- Gate 2: Data quality check (metrics correct)
+- Gate 3: Evidence verification (metrics documented)
+- Gate 4: Manager/QA approval (internal reviewer)
 - Gate 5: Documentation sign-off (ready to use)
-- Gate 6: External sharing (before sending out)
+- Gate 6: Stakeholder delivery (before sending out)
 
 ---
 

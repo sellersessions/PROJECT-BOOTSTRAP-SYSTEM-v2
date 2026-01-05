@@ -51,10 +51,10 @@ From KNOWLEDGE-SOURCE-TIERS.md, there are 4 tiers of information:
 
 - Tier 1: **YES** (track task completion)
 - Tier 2: **MAYBE** (if processes change, track why)
-- Tier 3: **MAYBE** (if compliance matters, track approvals)
+- Tier 3: **MAYBE** (if data accuracy matters, track approvals)
 - Tier 4: **NO** (usually single owner/manager)
 
-→ **Recommendation: Use Tier 1. Add Tiers 2 & 3 if compliance-critical.**
+→ **Recommendation: Use Tier 1. Add Tiers 2 & 3 if accuracy-critical.**
 
 ---
 
@@ -80,11 +80,11 @@ From KNOWLEDGE-SOURCE-TIERS.md, there are 4 tiers of information:
 
 ---
 
-#### **Legal/Compliance Project?**
+#### **Financial/Data-Critical Project?**
 
 - Tier 1: **YES** (track decisions, approvals)
-- Tier 2: **YES** (track rationale, precedents)
-- Tier 3: **YES** (documents, signatures, evidence)
+- Tier 2: **YES** (track rationale, patterns)
+- Tier 3: **YES** (data audit trail, metrics, evidence)
 - Tier 4: **YES** (stakeholder alignment, sign-offs)
 
 → **Recommendation: Use all 4 tiers (required).**
@@ -137,7 +137,7 @@ From KNOWLEDGE-SOURCE-TIERS.md, there are 4 tiers of information:
 - YES → Use Tier 3
 - NO → Skip Tier 3
 
-**Q7: Is accuracy critical?** (Financial, legal, medical, public-facing)
+**Q7: Is accuracy critical?** (Financial, technical, data integrity, public-facing)
 
 - YES → Use Tier 3
 - NO → Tier 3 optional
@@ -480,7 +480,7 @@ Add queries for each tier you selected:
 **When project scope changes:**
 
 - New stakeholders involved? Add/enhance Tier 4.
-- Legal/compliance needed? Add Tier 3 (audit trail).
+- Data accuracy needed? Add Tier 3 (audit trail).
 - Multiple sessions and forgetting past work? Add Tier 2.
 
 ---

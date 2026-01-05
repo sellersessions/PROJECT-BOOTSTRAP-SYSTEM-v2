@@ -128,7 +128,7 @@ Proceed?
 
 ## HIGH RISK PROJECTS (5-6 Gates)
 
-**Use this if:** Legal/financial implications, multiple departments, high consequence, executive visibility
+**Use this if:** Multi-channel operations, multiple teams, high consequence, stakeholder visibility
 
 ### Gate 1: Session Checkpoint (Required)
 
@@ -165,24 +165,24 @@ Proceed with alignment plan?
 
 **User's Response:** YES / NEED TO NOTIFY MORE PEOPLE / HOLD
 
-### Gate 5: Risk & Compliance Check (Required)
+### Gate 5: Risk & Accuracy Check (Required)
 
 **When:** Before any deliverable, before phase transitions
 
 **What Claude Shows:**
 
 ```
-Risk & Compliance Review: [Item]
+Risk & Accuracy Review: [Item]
 
-Legal/regulatory implications: [List if any]
+Data accuracy implications: [List if any]
 Financial implications: [List if any]
 Reputational risk: [Assessment]
-Compliance status: [OK / NEEDS REVIEW / BLOCKED]
+Accuracy status: [OK / NEEDS REVIEW / BLOCKED]
 
 Safe to proceed?
 ```
 
-**User's Response:** YES / NEEDS LEGAL REVIEW / NO
+**User's Response:** YES / NEEDS REVIEW / NO
 
 ### Gate 6 (Optional): Executive Approval
 
@@ -226,7 +226,7 @@ START: Know your risk profile?
    ├─ Gate 2: Decision Confirmation (required)
    ├─ Gate 3: Quality/Accuracy Check (required)
    ├─ Gate 4: Stakeholder Alignment (required)
-   ├─ Gate 5: Risk & Compliance Check (required)
+   ├─ Gate 5: Risk & Accuracy Check (required)
    └─ Gate 6: Executive Approval (optional)
    → 5-6 gates total
 ```

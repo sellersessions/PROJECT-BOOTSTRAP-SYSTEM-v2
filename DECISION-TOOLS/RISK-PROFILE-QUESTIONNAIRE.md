@@ -51,7 +51,7 @@ Answer each question honestly. Tally your points. Your total score determines ri
 
 - [ ] Low (easy to fix, no ripple effects) → 0 points
 - [ ] Medium (some rework needed, affects a team) → 1 point
-- [ ] High (financial loss, reputation risk, legal implications) → 2 points
+- [ ] High (financial loss, reputation risk, data accuracy implications) → 2 points
 
 **Q5: How quickly can errors be detected?**
 
@@ -173,7 +173,7 @@ Use **comprehensive bootstrap:**
 - 3-4 knowledge sources
 - Very detailed SESSION-STATE.md with timeline
 - Frequent context reloading + explicit approvals
-- Examples: Legal matters, financial decisions, public-facing initiatives, complex integrations
+- Examples: Multi-channel operations, financial decisions, API integrations, inventory management
 
 **Go to:** Gate-Selector.md (HIGH RISK path)
 

@@ -21,7 +21,7 @@ Bootstrap prevents **context drift** — when Claude forgets project state betwe
 
 - Low risk? (simple task) → 1-2 approval gates needed
 - Medium risk? (team collab) → 2-3 approval gates needed
-- High risk? (financial/legal) → 4-6 approval gates needed
+- High risk? (financial/technical) → 4-6 approval gates needed
 
 → Use: **DECISION-TOOLS/Risk-Profile-Questionnaire.md**
 
@@ -141,10 +141,10 @@ Session 2: "Continue with landing page"
 - Time to setup: 10 minutes
 - Example: EXAMPLE-PROJECT-A-DESIGN
 
-### 🔴 HIGH RISK (Financial/Legal/Critical)
+### 🔴 HIGH RISK (Financial/Technical/Critical)
 
-- Projects: Settlement documentation, financial planning, compliance
-- Gates needed: 4-6 (factual + patterns + evidence + legal + checkpoint + sharing)
+- Projects: Multi-channel inventory sync, financial reporting, product accuracy
+- Gates needed: 4-6 (factual + patterns + evidence + accuracy + checkpoint + approval)
 - Time to setup: 15 minutes
 - Example: Custom framework (contact us for complex cases)
 

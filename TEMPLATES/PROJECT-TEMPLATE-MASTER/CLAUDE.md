@@ -97,7 +97,7 @@
 
 - Design: Categorize feedback by theme (modern vs. traditional)
 - Tech: Categorize bugs by severity (critical, major, minor)
-- Legal: Categorize incidents by framework (FOG, DARVO, Triangulation)
+- E-commerce: Categorize patterns by performance tier (High ACOS, Low conversion, Seasonal)
 - Operations: Categorize issues by bottleneck type
 
 [PROJECT-SPECIFIC - Describe how Claude will categorize/analyze YOUR project]

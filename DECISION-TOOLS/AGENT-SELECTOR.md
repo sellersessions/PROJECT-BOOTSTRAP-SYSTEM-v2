@@ -121,7 +121,7 @@
 
 **Quality Assurance Agent** (Custom agent)
 
-- Use if: Accuracy/quality is critical (legal, financial, technical)
+- Use if: Accuracy/quality is critical (financial, technical, data integrity)
 - Likelihood: HIGH for high-risk projects
 - How: Reviews work before gate approvals
 
@@ -170,7 +170,7 @@
 
 - [ ] Low stakes → Standard tooling
 - [ ] Medium stakes → Add Quality Assurance Agent
-- [ ] High stakes (legal/financial) → Add Quality Assurance Agent + custom validation
+- [ ] High stakes (financial/technical) → Add Quality Assurance Agent + custom validation
 
 ### Section 4: Timeline & Evolution
 

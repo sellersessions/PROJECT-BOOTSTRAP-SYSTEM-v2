@@ -71,7 +71,7 @@ Bootstrap requires you maintain them; Claude reads them every session.
 - Design: Stakeholder preferences (what do they like?)
 - Tech: Common bugs (what breaks repeatedly?)
 - Operations: Bottlenecks (what slows things down?)
-- Legal: Behavioral patterns (what's the pattern?)
+- E-commerce: Sales patterns (what drives orders?)
 
 **File name ideas:**
 
@@ -109,7 +109,7 @@ Bootstrap requires you maintain them; Claude reads them every session.
 
 **When you need it:**
 
-- Legal: Screenshots, recordings, documents (proof)
+- E-commerce: Product listings, order history, metrics (proof)
 - Design: Design files, mockups, versions (deliverables)
 - Tech: Code commits, test results, deployment logs (evidence)
 - Financial: Receipts, invoices, agreements (proof)
@@ -134,7 +134,7 @@ Bootstrap requires you maintain them; Claude reads them every session.
 
 **Example entries:**
 
-- **Legal:** "Screenshot Jan 3: Shows text message. Proves timeline accuracy. Location: [path]. Status: Cataloged"
+- **E-commerce:** "Amazon Analytics Jan 3: Shows ACOS trend. Proves performance metric. Location: [path]. Status: Cataloged"
 - **Design:** "Mockup v3: Approved by stakeholder. Location: [path]. Status: Current"
 - **Tech:** "Test results: 95% coverage. Location: [path]. Status: Verified"
 
@@ -142,7 +142,7 @@ Bootstrap requires you maintain them; Claude reads them every session.
 
 ---
 
-### 🔴 TIER 4: STAKEHOLDERS/APPROVALS (Team/Legal Projects)
+### 🔴 TIER 4: STAKEHOLDERS/APPROVALS (Team/Business Projects)
 
 **Question:** Do you need to track who approved what, or who needs to be consulted?
 
@@ -152,7 +152,7 @@ Bootstrap requires you maintain them; Claude reads them every session.
 
 - Design: Stakeholder approvals (who signed off?)
 - Tech: Code review sign-offs (who reviewed?)
-- Legal: Solicitor confirmations (who advised?)
+- E-commerce: Vendor approvals (who authorized?)
 - Operations: Manager approvals (who authorized?)
 
 **File name ideas:**
@@ -177,7 +177,7 @@ Bootstrap requires you maintain them; Claude reads them every session.
 
 - **Design:** "Design direction modern - Stakeholder Sarah - Approved Jan 5"
 - **Tech:** "Code review PR-23 - Reviewer Mike - Approved with 2 minor fixes"
-- **Legal:** "Evidence list - Solicitor Eric - Approved pending redactions"
+- **E-commerce:** "Product audit list - QA Manager - Approved pending review"
 
 ✅ **Include TIER 4 if:** Approval chains matter
 
@@ -190,7 +190,7 @@ Bootstrap requires you maintain them; Claude reads them every session.
 | **Design**     | ✅ Yes | ✅ Yes   | ✅ Maybe | ✅ Yes   |
 | **Tech**       | ✅ Yes | ✅ Maybe | ✅ Maybe | ✅ Maybe |
 | **Operations** | ✅ Yes | 🟡 Maybe | ❌ No    | ❌ No    |
-| **Legal**      | ✅ Yes | ✅ Yes   | ✅ Yes   | ✅ Yes   |
+| **E-commerce** | ✅ Yes | ✅ Yes   | ✅ Yes   | ✅ Yes   |
 | **Financial**  | ✅ Yes | ✅ Maybe | ✅ Yes   | ✅ Yes   |
 | **Marketing**  | ✅ Yes | ✅ Yes   | 🟡 Maybe | 🟡 Maybe |
 
@@ -207,10 +207,10 @@ Bootstrap requires you maintain them; Claude reads them every session.
 
 ### Step 2: Name Your Files
 
-- [ ] Tier 1 file: ****\_\_\_\_****
-- [ ] Tier 2 file: ****\_\_\_\_****
-- [ ] Tier 3 file: ****\_\_\_\_****
-- [ ] Tier 4 file: ****\_\_\_\_****
+- [ ] Tier 1 file: \***\*\_\_\_\_\*\***
+- [ ] Tier 2 file: \***\*\_\_\_\_\*\***
+- [ ] Tier 3 file: \***\*\_\_\_\_\*\***
+- [ ] Tier 4 file: \***\*\_\_\_\_\*\***
 
 ### Step 3: Create the Files
 

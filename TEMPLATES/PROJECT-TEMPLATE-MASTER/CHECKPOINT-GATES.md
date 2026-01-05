@@ -109,7 +109,8 @@ User options:
 ```
 Claude shows: "Compliance checklist before finalizing:"
 - [ ] All facts verified
-- [ ] Sensitive info redacted
+- [ ] Data accuracy verified
+- [ ] Calculations/metrics reviewed
 - [ ] Format correct
 
 User options:
@@ -127,7 +128,7 @@ If you have more gates than you can manage, prioritize this way:
 1. 🔴 **Sharing Gate** — Never share with external parties without approval
 2. 🔴 **Accuracy Gate** — Prevent false information
 3. 🟠 **Approval Gate** — Get stakeholder sign-offs
-4. 🟠 **Compliance Gate** — Verify standards
+4. 🟠 **Accuracy Gate** — Verify data correctness
 5. 🟡 **Checkpoint Gate** — Save progress
 
 ---
